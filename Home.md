@@ -2,7 +2,6 @@
 "How To Fail Your Research Degree" is game which teaches Masters/PHD students proper research methods. This project is a digitized version of the existing [board game](http://howtofailyourresearchdegree.com/), allowing teams of players to play the game without needing to prepare anything before playing.
 
 
-[Issue Tracker](https://github.com/MLOliverB/How-To-Fail-Your-Research-Degree/issues)  
 [Project Initiation Document](https://stgit.dcs.gla.ac.uk/team-project-h/2021/cs01/cs01-main/-/wikis/Project-Initiation-Document)  
 
 In the code of this project, we followed a naming guide in order to ensure the code is consistent and easy to read.  
